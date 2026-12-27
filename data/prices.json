@@ -1,6 +1,6 @@
 {
-  "lastScrapeTime": "2026-12-27T12:04:45.919683+08:00",
-  "lastScrapeStatus": "success:0, failed:15",
+  "lastScrapeTime": "2026-12-27T19:05:15.286371+08:00",
+  "lastScrapeStatus": "success:2, failed:13",
   "sources": {
     "guantao": {
       "name": "河北馆陶鸡蛋报价",
@@ -9,7 +9,7 @@
       "color": "pink",
       "region": "河北邯郸馆陶",
       "category": "粉蛋核心",
-      "status": "pending",
+      "status": "updated",
       "article": {
         "title": "",
         "date": null,
@@ -24,14 +24,8 @@
           "name": "",
           "rows": [
             {
-              "spec": "60斤",
-              "today": 15,
-              "yesterday": null,
-              "change": null
-            },
-            {
-              "spec": "60斤",
-              "today": 436,
+              "spec": "40斤",
+              "today": 468,
               "yesterday": null,
               "change": null
             }
@@ -48,94 +42,30 @@
       "color": "pink",
       "region": "广东/全国到户收购价",
       "category": "粉蛋核心",
-      "status": "pending",
-      "article": null,
+      "status": "updated",
+      "article": {
+        "title": "",
+        "date": null,
+        "time": null,
+        "url": "https://top.baidu.com/board?tab=homepage&sa=pcindex_a_right&source=r_bangdan_searcha",
+        "source": "baidu"
+      },
       "groups": [
         {
-          "name": "粉蛋 · 360枚/箱 · 元/箱",
+          "name": "",
           "rows": [
             {
-              "spec": "45斤",
-              "yesterday": null,
-              "today": null,
-              "change": null
-            },
-            {
-              "spec": "44斤",
-              "yesterday": null,
-              "today": null,
-              "change": null
-            },
-            {
-              "spec": "43斤",
-              "yesterday": null,
-              "today": null,
-              "change": null
-            },
-            {
-              "spec": "42斤",
-              "yesterday": null,
-              "today": null,
-              "change": null
-            },
-            {
-              "spec": "41斤",
-              "yesterday": null,
-              "today": null,
-              "change": null
-            },
-            {
               "spec": "40斤",
+              "today": 468,
               "yesterday": null,
-              "today": null,
-              "change": null
-            },
-            {
-              "spec": "39斤",
-              "yesterday": null,
-              "today": null,
-              "change": null
-            },
-            {
-              "spec": "38斤",
-              "yesterday": null,
-              "today": null,
-              "change": null
-            },
-            {
-              "spec": "37斤",
-              "yesterday": null,
-              "today": null,
-              "change": null
-            },
-            {
-              "spec": "36斤",
-              "yesterday": null,
-              "today": null,
-              "change": null
-            },
-            {
-              "spec": "35斤",
-              "yesterday": null,
-              "today": null,
-              "change": null
-            },
-            {
-              "spec": "34斤",
-              "yesterday": null,
-              "today": null,
-              "change": null
-            },
-            {
-              "spec": "33斤",
-              "yesterday": null,
-              "today": null,
               "change": null
             }
           ]
         }
       ],
-      "note": "46-43斤：轻1斤减2元 | 42-38斤：轻1斤减2元 | 37-33斤：轻1斤减4元"
+      "note": "46-43斤：轻1斤减2元 | 42-38斤：轻1斤减2元 | 37-33斤：轻1斤减4元",
+      "trend": null,
+      "trendValue": null
     },
     "xishui": {
       "name": "浠水蛋品交易中心",
