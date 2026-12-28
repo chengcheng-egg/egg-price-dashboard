@@ -1,6 +1,6 @@
 {
-  "lastScrapeTime": "2026-12-27T19:05:15.286371+08:00",
-  "lastScrapeStatus": "success:2, failed:13",
+  "lastScrapeTime": "2026-12-28T12:33:17.320352+08:00",
+  "lastScrapeStatus": "success:0, failed:15",
   "sources": {
     "guantao": {
       "name": "河北馆陶鸡蛋报价",
@@ -9,7 +9,7 @@
       "color": "pink",
       "region": "河北邯郸馆陶",
       "category": "粉蛋核心",
-      "status": "updated",
+      "status": "pending",
       "article": {
         "title": "",
         "date": null,
@@ -42,7 +42,7 @@
       "color": "pink",
       "region": "广东/全国到户收购价",
       "category": "粉蛋核心",
-      "status": "updated",
+      "status": "pending",
       "article": {
         "title": "",
         "date": null,
